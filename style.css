@@ -1,0 +1,11 @@
+body{margin:0;font-family:Arial,sans-serif;overflow:hidden;
+background:linear-gradient(135deg,#ff7eb3,#ff758c,#ffb199);height:100vh;
+display:flex;align-items:center;justify-content:center}
+.card,#success{background:#ffffffdd;padding:30px;border-radius:20px;
+text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.q{font-size:28px;font-weight:bold}.gif{font-size:64px}
+button{padding:14px 28px;border:none;border-radius:30px;font-size:20px;cursor:pointer}
+#yes{background:#ff3b7d;color:#fff}#no{background:#666;color:#fff;position:relative}
+.hidden{display:none}.big{font-size:70px}
+.heart{position:fixed;bottom:-20px;font-size:20px;animation:rise 8s linear forwards}
+@keyframes rise{to{transform:translateY(-120vh);opacity:0}}
